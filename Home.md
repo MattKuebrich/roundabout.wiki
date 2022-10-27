@@ -2,7 +2,7 @@
 
 <img src="https://github.com/MattKuebrich/roundabout/blob/main/images/roundabout_v1.1_board.jpg" width="500">
 
-# explanation of circuit blocks
+# Explanation of circuit blocks
 
 ### VCOs
 There are 3 VCOs, 1 with triangle and square outputs and 2 with saw outputs. 
