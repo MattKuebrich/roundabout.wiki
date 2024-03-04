@@ -1,4 +1,4 @@
-# roundabout v1.1 manual (in progress)
+# roundabout v1.1 manual
 
 <img src="https://github.com/MattKuebrich/roundabout/blob/main/images/roundabout_v1.1_board.jpg" width="500">
 
@@ -59,7 +59,7 @@ I referenced, borrowed and learned from a variety of sources for this project.
 
 The general structure of having simple patchable circuit blocks came from the [Lorre Mille Double Knot](https://lorre-mill.com/doubleknot) and [Elliot Williams' Klangorium](https://github.com/hexagon5un/klangorium).
 
-For the VCOs, I referenced [quite](http://evilturtle.nl/projects/fmdronesynth.htm) [a](https://electro-music.com/forum/topic-28799.html) [few](https://hackaday.com/2015/09/11/logic-noise-playing-in-tune-with-an-exponential-vco/) [different](https://www.youtube.com/watch?v=4qxgwN9aq8E) [sources](http://musicfromouterspace.com/analogsynth_new/WSG2010/wsg_page9.html#PSEUDOCV).
+For the VCOs, I referenced [quite](http://evilturtle.nl/projects/fmdronesynth.html) [a](https://electro-music.com/forum/topic-28799.html) [few](https://hackaday.com/2015/09/11/logic-noise-playing-in-tune-with-an-exponential-vco/) [different](https://www.youtube.com/watch?v=4qxgwN9aq8E) [sources](http://musicfromouterspace.com/analogsynth_new/WSG2010/wsg_page9.html#PSEUDOCV).
 
 The logic blocks were largely inspired by the awesome ["Logic Noise" series of articles on Hackaday](https://hackaday.com/tag/logic-noise/).
 
